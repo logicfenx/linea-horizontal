@@ -1,0 +1,19 @@
+{
+    "name": "@logicfenx/linea-horizontal",
+    "version": "1.0.0",
+    "description": "Paquete NPM correspondiente a linea-horizontal",
+    "main": "index.js",
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "repository": {
+        "type": "git",
+        "url": "git+https://github.com/logicfenx/linea-horizontal.git"
+    },
+    "author": "Logicfenx",
+    "license": "MIT",
+    "bugs": {
+        "url": "https://sitiosweb.info/linea-horizontal/"
+    },
+    "homepage": "https://sitiosweb.info/linea-horizontal/"
+}
